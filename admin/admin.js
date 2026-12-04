@@ -41,16 +41,6 @@
       { key: "directorName", label: "Director's name", type: "text" },
       { key: "directorMsg", label: "Director's message", type: "textarea", rows: 14 }
     ],
-    team: [
-      { key: "staff1Name", label: "Member 1 — name", type: "text" },
-      { key: "staff1Role", label: "Member 1 — role", type: "text" },
-      { key: "staff2Name", label: "Member 2 — name", type: "text" },
-      { key: "staff2Role", label: "Member 2 — role", type: "text" },
-      { key: "staff3Name", label: "Member 3 — name", type: "text" },
-      { key: "staff3Role", label: "Member 3 — role", type: "text" },
-      { key: "staff4Name", label: "Member 4 — name", type: "text" },
-      { key: "staff4Role", label: "Member 4 — role", type: "text" }
-    ],
     contact: [
       { key: "address", label: "School address (Visit card)", type: "textarea", rows: 2 }
     ]
@@ -70,13 +60,29 @@
       { key: "hero3", label: "Slideshow — Culture day" },
       { key: "hero4", label: "Slideshow — School trip" },
       { key: "hero5", label: "Slideshow — Graduation" },
-      { key: "hero6", label: "Slideshow — Playgroup" }
+      { key: "hero6", label: "Slideshow — Playgroup" },
+      { key: "hero7", label: "Slideshow — Our school" }
     ],
     activities: [
-      { key: "act1", label: "Swimming" },
-      { key: "act2", label: "Culture Day" },
-      { key: "act3", label: "School trip" },
-      { key: "act4", label: "Cooking Day" }
+      { key: "act1", label: "Swimming photo 1" },
+      { key: "act1b", label: "Swimming photo 2" },
+      { key: "act1c", label: "Swimming photo 3" },
+      { key: "act1d", label: "Swimming photo 4" },
+      { key: "act2", label: "Culture day photo 1" },
+      { key: "act2b", label: "Culture day photo 2" },
+      { key: "act2c", label: "Culture day photo 3" },
+      { key: "act3", label: "School trip photo 1" },
+      { key: "act3b", label: "School trip photo 2" },
+      { key: "act3c", label: "School trip photo 3" },
+      { key: "act3d", label: "School trip photo 4" },
+      { key: "act4", label: "Cooking photo 1" },
+      { key: "act4b", label: "Cooking photo 2" },
+      { key: "act4c", label: "Cooking photo 3" },
+      { key: "act4d", label: "Cooking photo 4" },
+      { key: "act5", label: "Playgroup photo 1" },
+      { key: "act5b", label: "Playgroup photo 2" },
+      { key: "act5c", label: "Playgroup photo 3" },
+      { key: "act5d", label: "Playgroup photo 4" }
     ],
     gallery: [
       { key: "gal1", label: "Gallery — Swimming lesson" },
@@ -88,13 +94,7 @@
       { key: "gal7", label: "Gallery — Classroom art" },
       { key: "gal8", label: "Gallery — Floating practice" }
     ],
-    director: [{ key: "staffDir", label: "Director's photo" }],
-    team: [
-      { key: "staff1", label: "Member 1 photo" },
-      { key: "staff2", label: "Member 2 photo" },
-      { key: "staff3", label: "Member 3 photo" },
-      { key: "staff4", label: "Member 4 photo" }
-    ]
+    director: [{ key: "staffDir", label: "Director's photo" }]
   };
 
   var defaults = {}; // data-cms defaults parsed from ../index.html

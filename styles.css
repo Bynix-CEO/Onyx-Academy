@@ -171,11 +171,16 @@ img { max-width: 100%; height: auto; display: block; }
 .tick-list li::before { content: "✓"; position: absolute; left: 0; color: var(--red); font-weight: bold; }
 
 /* Activities */
-.activity-list { display: grid; gap: 1.4rem; margin-top: 1.5rem; }
-.activity { display: grid; grid-template-columns: 240px 1fr; gap: 1.4rem; align-items: center; padding-bottom: 1.4rem; border-bottom: 1px solid var(--line); }
+.activity-list { display: grid; gap: 2.2rem; margin-top: 1.5rem; }
+.activity { display: block; padding-bottom: 2.2rem; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
 .activity:last-child { border-bottom: none; padding-bottom: 0; }
 .activity h3 { margin-bottom: 0.3rem; }
-.activity p { margin: 0; color: #3c4147; }
+.activity-text p { margin: 0; color: #3c4147; max-width: 60rem; }
+.activity-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.8rem; margin-top: 1.1rem; }
+.activity-photos .ph { min-height: 0; aspect-ratio: 4 / 3; }
+.activity-photos .ph.has-photo img { height: 100%; }
+/* Deep links from the homepage land below the sticky header */
+.panel { scroll-margin-top: 90px; }
 
 /* Gallery */
 .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.9rem; margin-top: 1.5rem; }
@@ -382,6 +387,16 @@ img { max-width: 100%; height: auto; display: block; }
 .explore-card span { color: var(--muted); font-size: 0.95rem; }
 .explore-card .explore-go { margin-top: 0.5rem; color: var(--red-deep); font-weight: 700; font-size: 0.95rem; }
 
+/* Homepage glimpse teasers */
+.glimpse-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 1.5rem; }
+.glimpse-card { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--paper); }
+.glimpse-card:hover { border-color: var(--red); }
+.ph.has-photo.glimpse-photo { border-radius: 0; aspect-ratio: 4 / 3; min-height: 0; }
+.ph.has-photo.glimpse-photo img { border-radius: 0; height: 100%; }
+.glimpse-body { padding: 1.1rem 1.3rem 1.3rem; }
+.glimpse-body h3 { margin-bottom: 0.3rem; }
+.glimpse-body p { margin: 0 0 0.9rem; color: var(--muted); }
+
 /* Responsive */
 @media (max-width: 900px) {
   .hero-grid, .about-grid, .admissions-grid, .director-grid { grid-template-columns: 1fr; }
@@ -393,6 +408,7 @@ img { max-width: 100%; height: auto; display: block; }
   .slide-btn { width: 36px; height: 36px; font-size: 1.1rem; }
   .director-photo { position: static; min-height: 0; max-width: 340px; }
   .explore-grid { grid-template-columns: 1fr; }
+  .glimpse-grid { grid-template-columns: 1fr; }
   .learning-grid { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .news-grid { grid-template-columns: 1fr; }
