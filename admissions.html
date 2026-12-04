@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions 2027 — Onyx Academy, Shanzu</title>
+  <meta name="description" content="Apply for 2027 admission at Onyx Academy, Shanzu: open chances in Playgroup, PP1, PP2 and Grade 1 to Grade 6. Send an inquiry or call 0725 535 887.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2e33'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23c8102e' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="announce" id="announceBar" hidden>
+    <div class="wrap announce-inner">
+      <span data-cms="announceText">Admissions for 2027 are now open — call us to book a school tour!</span>
+      <button type="button" data-dismiss aria-label="Dismiss announcement">&times;</button>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Onyx Academy home">
+        <span class="brand-crest" aria-hidden="true">O</span>
+        <span class="brand-text">
+          <span class="brand-name">Onyx Academy</span>
+          <span class="brand-sub">Shanzu &middot; Playgroup to Grade 6</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="learning.html">Learning</a>
+        <a href="activities.html">Activities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-red btn-small" href="admissions.html" aria-current="page">2027 Intake Open</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>Admissions 2027</h1>
+        <p class="section-lede">Book your child into our clean, safe and homely school environment — visit us while space is still available.</p>
+      </div>
+    </section>
+
+    <section class="section section-onyx">
+      <div class="wrap admissions-grid">
+        <div>
+          <h2>Inquiries now open for 2027 enrollment in:</h2>
+          <ul class="class-pills" aria-label="Classes open for 2027">
+            <li>Playgroup</li><li>PP1</li><li>PP2</li>
+            <li>Grade 1</li><li>Grade 2</li><li>Grade 3</li>
+            <li>Grade 4</li><li>Grade 5</li><li>Grade 6</li>
+          </ul>
+          <ol class="steps">
+            <li><strong>1. Enquire</strong> &mdash; call, email or send the form.</li>
+            <li><strong>2. Visit</strong> &mdash; tour the school with your child.</li>
+            <li><strong>3. Enrol</strong> &mdash; complete admission for 2027.</li>
+          </ol>
+          <p class="contact-line">Prefer to talk? Call <a href="tel:+254725535887" data-cms-phone="">0725 535 887</a> or email <a href="mailto:onyxacademy2019@gmail.com" data-cms-email>onyxacademy2019@gmail.com</a>.</p>
+          <p class="contact-line">We are located in Majaoni, Shanzu, along Utange Road, Mombasa. Call, text or WhatsApp <a href="tel:+254725535887" data-cms-phone="">0725 535 887</a> to book an interview.</p>
+        </div>
+        <form class="inquiry-form" id="inquiryForm">
+          <h3>2027 inquiry form</h3>
+          <p class="form-note">Fill this in and it is sent straight to the school. We will call you back.</p>
+          <label>Parent / guardian name
+            <input type="text" name="name" required autocomplete="name" placeholder="Your full name">
+          </label>
+          <label>Phone number
+            <input type="tel" name="phone" required autocomplete="tel" placeholder="07xx xxx xxx">
+          </label>
+          <label>Class applying for
+            <select name="class" required>
+              <option value="">Choose a class&hellip;</option>
+              <option>Playgroup</option><option>PP1</option><option>PP2</option>
+              <option>Grade 1</option><option>Grade 2</option><option>Grade 3</option>
+              <option>Grade 4</option><option>Grade 5</option><option>Grade 6</option>
+            </select>
+          </label>
+          <label>Message <span class="optional">(optional)</span>
+            <textarea name="message" rows="4" placeholder="Anything you would like us to know"></textarea>
+          </label>
+          <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="form-status" id="formStatus" role="status" aria-live="polite" hidden></p>
+          <button class="btn btn-red" type="submit">Send inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">Onyx Academy &mdash; Shanzu</p>
+        <p>Playgroup to Grade 6 &middot; 2027 inquiries now open</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin/" class="admin-link">Site admin</a>
+      </nav>
+      <p class="copyright">&copy; <span id="year">2026</span> Onyx Academy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="cms-data.js"></script>
+  <script src="cms.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

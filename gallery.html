@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery — Onyx Academy, Shanzu</title>
+  <meta name="description" content="Photo gallery of Onyx Academy, Shanzu: coding & robotics, Class of 2026 graduation, swimming, playgroup hands-on activities, trips and culture days.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2e33'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23c8102e' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="announce" id="announceBar" hidden>
+    <div class="wrap announce-inner">
+      <span data-cms="announceText">Admissions for 2027 are now open — call us to book a school tour!</span>
+      <button type="button" data-dismiss aria-label="Dismiss announcement">&times;</button>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Onyx Academy home">
+        <span class="brand-crest" aria-hidden="true">O</span>
+        <span class="brand-text">
+          <span class="brand-name">Onyx Academy</span>
+          <span class="brand-sub">Shanzu &middot; Playgroup to Grade 6</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="learning.html">Learning</a>
+        <a href="activities.html">Activities</a>
+        <a href="gallery.html" class="active" aria-current="page">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-red btn-small" href="admissions.html">2027 Intake Open</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>Photo gallery</h1>
+        <p class="section-lede">Glimpses of everyday life at Onyx Academy, grouped by activity.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="filter-bar" id="filterBar" role="group" aria-label="Filter photos by category">
+          <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="coding">Coding &amp; Robotics</button>
+          <button type="button" class="filter-btn" data-filter="graduation">Graduation 2026</button>
+          <button type="button" class="filter-btn" data-filter="swimming">Swimming</button>
+          <button type="button" class="filter-btn" data-filter="playgroup">Playgroup Hands-On</button>
+          <button type="button" class="filter-btn" data-filter="trips">Trips</button>
+          <button type="button" class="filter-btn" data-filter="culture">Culture Days</button>
+          <button type="button" class="filter-btn" data-filter="cooking">Cooking</button>
+          <button type="button" class="filter-btn" data-filter="school">Our School</button>
+        </div>
+
+        <section class="gallery-cat" data-cat="coding" aria-label="Coding and robotics class">
+          <h2>Coding &amp; Robotics Class <span class="cat-note">in partnership with Smart Brain Kenya</span></h2>
+          <div class="gallery-grid">
+            <figure class="ph has-photo"><img src="images/coding-smart-brains-teacher-helping.jpg" alt="Smart Brain Kenya trainer helping pupils on laptops" loading="lazy"><figcaption>Coding lesson with Smart Brain Kenya</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/coding-girls-on-laptops.jpg" alt="Girls working on laptops in a coding lesson" loading="lazy"><figcaption>Hands on the keyboard</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/coding-pupils-listening-laptops.jpg" alt="Pupils listening during a coding lesson" loading="lazy"><figcaption>Learning new skills</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/coding-pupils-sharing-laptop.jpg" alt="Pupils learning together on a laptop in class" loading="lazy"><figcaption>Teamwork on screen</figcaption></figure>
+            <figure class="ph has-photo" data-cms-img="gal6" data-cms-label="Pupil using a Chromebook in a computer lesson"><img src="images/coding-pupil-chromebook.jpg" alt="Pupil using a Chromebook in a computer lesson" loading="lazy"><figcaption>Computer time</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="gallery-cat" data-cat="graduation" aria-label="Class of 2026 graduation">
+          <h2>Class of 2026 Graduation</h2>
+          <div class="gallery-grid">
+            <figure class="ph has-photo"><img src="images/graduation-2026-portrait-girl.jpg" alt="Graduate portrait of a girl in cap and gown" loading="lazy"><figcaption>Proud graduate</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/graduation-2026-portrait-boy.jpg" alt="Graduate portrait of a boy in cap and gown" loading="lazy"><figcaption>Proud graduate</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/graduation-2026-certificates.jpg" alt="Graduates holding certificates and gifts" loading="lazy"><figcaption>Certificates day</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/graduation-2026-seated-gifts.jpg" alt="Seated graduates with gifts and report cards" loading="lazy"><figcaption>Gifts and report cards</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/graduation-2026-cake-cutting.jpg" alt="Graduates cutting their celebration cake together" loading="lazy"><figcaption>Cutting the cake</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/graduation-2026-assembly-tent.jpg" alt="Graduation ceremony assembly under a tent" loading="lazy"><figcaption>Celebration assembly</figcaption></figure>
+            <figure class="ph has-photo rotate-90"><img src="images/graduation-2026-graduates-row.jpg" alt="Graduates lined up in gowns and garlands" loading="lazy"><figcaption>The graduating class</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="gallery-cat" data-cat="swimming" aria-label="Swimming">
+          <h2>Swimming</h2>
+          <div class="gallery-grid">
+            <figure class="ph has-photo"><img src="images/swimming-poolside-smiles.jpg" alt="Pupils smiling at the edge of the swimming pool" loading="lazy"><figcaption>Poolside smiles</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/swimming-coach-guiding-pupil.jpg" alt="Swimming coach guiding a pupil in the pool" loading="lazy"><figcaption>Guided practice</figcaption></figure>
+            <figure class="ph has-photo" data-cms-img="gal1" data-cms-label="Swimming instructor teaching a pupil"><img src="images/swimming-instructor-lesson.jpg" alt="Swimming instructor teaching a pupil to swim" loading="lazy"><figcaption>Learning strokes</figcaption></figure>
+            <figure class="ph has-photo" data-cms-img="gal8" data-cms-label="Pupils practising floating in a swimming lesson"><img src="images/swimming-floating-practice.jpg" alt="Pupils practising floating during a swimming lesson" loading="lazy"><figcaption>Floating practice</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="gallery-cat" data-cat="playgroup" aria-label="Playgroup hands-on activities">
+          <h2>Playgroup Hands-On Activities</h2>
+          <div class="gallery-grid">
+            <figure class="ph has-photo"><img src="images/playgroup-puzzle-mats-group.jpg" alt="Playgroup children playing together with puzzle mats" loading="lazy"><figcaption>Puzzle time together</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/playgroup-puzzle-mats-girls.jpg" alt="Girls building with colourful puzzle mats" loading="lazy"><figcaption>Building with mats</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/playgroup-foam-letters-toddler.jpg" alt="A toddler playing with foam letters" loading="lazy"><figcaption>First letters</figcaption></figure>
+            <figure class="ph has-photo" data-cms-img="gal7" data-cms-label="Young pupils holding their artwork"><img src="images/playgroup-holding-artwork.jpg" alt="Young pupils proudly holding their artwork" loading="lazy"><figcaption>Proud artists</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/playgroup-colouring-class.jpg" alt="Pupils colouring in class" loading="lazy"><figcaption>Colouring in class</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="gallery-cat" data-cat="trips" aria-label="Trips">
+          <h2>Trips</h2>
+          <div class="gallery-grid">
+            <figure class="ph has-photo"><img src="images/trips-fort-jesus-dhow-group.jpg" alt="Pupils and teachers on a trip beside a dhow sail" loading="lazy"><figcaption>Fort Jesus visit</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/trips-fort-jesus-model.jpg" alt="Pupils studying a model of Fort Jesus" loading="lazy"><figcaption>Studying the fort model</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/trips-fort-jesus-listening.jpg" alt="Pupils listening during a guided trip" loading="lazy"><figcaption>Listening and learning</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/trips-farm-animals-pig-turkey.jpg" alt="Pupils meeting a pig and a turkey on a farm visit" loading="lazy"><figcaption>Farm friends</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/trips-farm-nature-walk.jpg" alt="Pupils walking through greenery on a farm trip" loading="lazy"><figcaption>Nature walk</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/trips-farm-banana-tree.jpg" alt="Two pupils beside a banana tree on a farm trip" loading="lazy"><figcaption>Banana tree stop</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/trips-market-visit-onions.jpg" alt="Pupils at a market stall with onions and tomatoes" loading="lazy"><figcaption>Market visit</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/trips-pupils-arriving.jpg" alt="Pupils in uniform arriving for a school trip" loading="lazy"><figcaption>Arriving in style</figcaption></figure>
+            <figure class="ph has-photo" data-cms-img="gal3" data-cms-label="Pupils enjoying snacks on a school trip"><img src="images/trips-snacks.jpg" alt="Pupils enjoying snacks during a school trip" loading="lazy"><figcaption>Snack break</figcaption></figure>
+            <figure class="ph has-photo" data-cms-img="gal4" data-cms-label="Pupils sharing a meal on a school trip"><img src="images/trips-sharing-meal.jpg" alt="Pupils sharing a meal during a school trip" loading="lazy"><figcaption>Lunch together</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/trips-pupils-uniform-outing.jpg" alt="Pupils in school uniform posing on an outing" loading="lazy"><figcaption>Out and about</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/trips-teacher-group.jpg" alt="Teacher with pupils in a group photo on a trip" loading="lazy"><figcaption>Group photo</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="gallery-cat" data-cat="culture" aria-label="Culture days">
+          <h2>Culture Days</h2>
+          <div class="gallery-grid">
+            <figure class="ph has-photo"><img src="images/culture-day-beaded-costumes.jpg" alt="Pupils in colourful beaded traditional dress" loading="lazy"><figcaption>Beads and colour</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/culture-day-traditional-dress-group.jpg" alt="Pupils in traditional dress gathered on culture day" loading="lazy"><figcaption>Celebrating together</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/culture-day-reading-performance.jpg" alt="A pupil in a feathered headdress reading aloud" loading="lazy"><figcaption>Reading performance</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="gallery-cat" data-cat="cooking" aria-label="Cooking days">
+          <h2>Cooking Days</h2>
+          <div class="gallery-grid">
+            <figure class="ph has-photo"><img src="images/cooking-chef-hats-flour-hands.jpg" alt="Two pupils in chef hats showing floury hands" loading="lazy"><figcaption>Little chefs</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/cooking-rolling-dough.jpg" alt="Pupils rolling dough during a cooking lesson" loading="lazy"><figcaption>Rolling dough</figcaption></figure>
+            <figure class="ph has-photo" data-cms-img="gal5" data-cms-label="Pupils mixing flour during cooking"><img src="images/cooking-mixing-flour.jpg" alt="Pupils mixing flour and yeast during cooking" loading="lazy"><figcaption>Mixing flour</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/cooking-cutting-dough.jpg" alt="Pupils cutting dough while cooking" loading="lazy"><figcaption>Cutting dough</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/learning-enterprise-shop-roleplay.jpg" alt="Pupils practising buying and selling in an enterprise lesson" loading="lazy"><figcaption>Enterprise roleplay</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="gallery-cat" data-cat="school" aria-label="Our school">
+          <h2>Our School</h2>
+          <div class="gallery-grid">
+            <figure class="ph has-photo" data-cms-img="gal2" data-cms-label="School wall painted with learning murals"><img src="images/school-wall-learning-murals.jpg" alt="School wall painted with shapes and days of the week" loading="lazy"><figcaption>Learning murals</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/school-building-alphabet-murals.jpg" alt="School building decorated with alphabet murals" loading="lazy"><figcaption>Our classrooms</figcaption></figure>
+            <figure class="ph has-photo"><img src="images/school-uniform-crest-tshirts.jpg" alt="School T-shirts with the Onyx Academy crest" loading="lazy"><figcaption>School uniform</figcaption></figure>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">Onyx Academy &mdash; Shanzu</p>
+        <p>Playgroup to Grade 6 &middot; 2027 inquiries now open</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin/" class="admin-link">Site admin</a>
+      </nav>
+      <p class="copyright">&copy; <span id="year">2026</span> Onyx Academy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="cms-data.js"></script>
+  <script src="cms.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

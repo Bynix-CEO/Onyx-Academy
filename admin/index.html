@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Admin — Onyx Academy</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="admin.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2e33'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23c8102e' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E">
+</head>
+<body data-admin="1">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Login gate -->
+  <div class="login-overlay" id="loginOverlay">
+    <form class="login-card" id="loginForm">
+      <h1>Site Admin</h1>
+      <p>Onyx Academy website control panel. Enter the admin passcode to continue.</p>
+      <label>Passcode
+        <input type="password" id="passcodeInput" autocomplete="current-password" placeholder="Enter passcode">
+      </label>
+      <p class="login-error" id="loginError" hidden>Wrong passcode — try again.</p>
+      <button class="btn btn-red" type="submit">Unlock dashboard</button>
+      <p class="login-hint">First time? The starting passcode is <strong>onyx2027</strong> — change it in Settings below.</p>
+    </form>
+  </div>
+
+  <header class="admin-topbar">
+    <div class="wrap admin-topbar-inner">
+      <div>
+        <p class="admin-title">Onyx Academy &mdash; Site Admin</p>
+        <p class="admin-subtitle">Edit website text, photos, notices &amp; contact details</p>
+      </div>
+      <div class="admin-top-actions">
+        <a class="btn btn-outline-light btn-small" href="../" target="_blank" rel="noopener">View website</a>
+        <button class="btn btn-small btn-ghost" id="logoutBtn" type="button">Lock</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <p class="server-warning" id="serverWarning" hidden>
+      You opened this page directly as a file. The dashboard needs the site running through a local server
+      (e.g. VS Code &ldquo;Live Server&rdquo; or <code>python -m http.server</code>) or hosted online &mdash;
+      otherwise your edits cannot reach the website. See the README for steps.
+    </p>
+    <p class="publish-reminder">
+      Edits save instantly and show on the website in <strong>this browser</strong>.
+      To make them live for <strong>everyone</strong>, use <a href="#sec-backup">Backup &amp; Publish</a> &rarr;
+      <strong>Download publish file</strong> and place <code>cms-data.js</code> next to <code>index.html</code> on your hosting.
+    </p>
+  </div>
+
+  <nav class="wrap admin-jump" aria-label="Dashboard sections">
+    <a href="#sec-announce">Announcement</a>
+    <a href="#sec-home">Homepage</a>
+    <a href="#sec-about">About &amp; Learning</a>
+    <a href="#sec-activities">Activities</a>
+    <a href="#sec-photos">Photos</a>
+    <a href="#sec-staff">Staff</a>
+    <a href="#sec-notices">Notices</a>
+    <a href="#sec-contact">Contact</a>
+    <a href="#sec-backup">Backup</a>
+  </nav>
+
+  <main id="main" class="wrap admin-main">
+    <section class="admin-card" id="sec-announce">
+      <h2>Announcement bar</h2>
+      <p class="admin-help">A banner across the very top of the website. Use it for urgent news, e.g. &ldquo;Visiting day moved to Saturday&rdquo;.</p>
+      <label class="check-row"><input type="checkbox" id="announceVisible"> Show announcement bar on the website</label>
+      <div data-text-group="announce"></div>
+      <button class="btn btn-slate" type="button" data-save-group="announce">Save announcement</button>
+    </section>
+
+    <section class="admin-card" id="sec-home">
+      <h2>Homepage text</h2>
+      <div data-text-group="home"></div>
+      <button class="btn btn-slate" type="button" data-save-group="home">Save homepage text</button>
+    </section>
+
+    <section class="admin-card" id="sec-about">
+      <h2>About &amp; Learning text</h2>
+      <div data-text-group="about"></div>
+      <button class="btn btn-slate" type="button" data-save-group="about">Save this section</button>
+    </section>
+
+    <section class="admin-card" id="sec-activities">
+      <h2>Activities</h2>
+      <h3>Descriptions</h3>
+      <div data-text-group="activities"></div>
+      <button class="btn btn-slate" type="button" data-save-group="activities">Save descriptions</button>
+      <h3>Activity photos</h3>
+      <div data-slot-group="activities"></div>
+    </section>
+
+    <section class="admin-card" id="sec-photos">
+      <h2>Website photos</h2>
+      <p class="admin-help">Click a photo box to upload a replacement from your phone or computer. Photos are resized automatically.</p>
+      <h3>Homepage slideshow photos</h3>
+      <div data-slot-group="hero"></div>
+      <h3>Gallery photos</h3>
+      <div data-slot-group="gallery"></div>
+    </section>
+
+    <section class="admin-card" id="sec-staff">
+      <h2>Staff</h2>
+      <h3>Director</h3>
+      <div data-slot-group="director"></div>
+      <div data-text-group="director"></div>
+      <button class="btn btn-slate" type="button" data-save-group="director">Save director details</button>
+      <h3>Team members</h3>
+      <div data-slot-group="team"></div>
+      <div data-text-group="team"></div>
+      <button class="btn btn-slate" type="button" data-save-group="team">Save team details</button>
+    </section>
+
+    <section class="admin-card" id="sec-notices">
+      <h2>News &amp; notices</h2>
+      <p class="admin-help">Notices appear in a &ldquo;News &amp; notices&rdquo; section on the homepage. Delete them all and the section hides itself.</p>
+      <form id="noticeForm" class="notice-form">
+        <label>Title <input type="text" id="noticeTitle" required maxlength="120" placeholder="e.g. Swimming gala results"></label>
+        <label>Date <input type="date" id="noticeDate" required></label>
+        <label>Message <textarea id="noticeBody" rows="3" required maxlength="2000" placeholder="Write the notice here"></textarea></label>
+        <button class="btn btn-red" type="submit">Add notice</button>
+      </form>
+      <div id="noticeList" class="notice-list"></div>
+    </section>
+
+    <section class="admin-card" id="sec-contact">
+      <h2>Contact details</h2>
+      <p class="admin-help">Changing these updates the phone number and email everywhere on the website.</p>
+      <div data-setting-group="contact"></div>
+      <div data-text-group="contact"></div>
+      <button class="btn btn-slate" type="button" data-save-group="contact">Save contact details</button>
+    </section>
+
+    <section class="admin-card" id="sec-backup">
+      <h2>Backup, publish &amp; settings</h2>
+      <p class="admin-help" id="storageInfo">Storage: calculating&hellip;</p>
+      <div class="backup-grid">
+        <div>
+          <h3>Publish for everyone</h3>
+          <p>Downloads a <code>cms-data.js</code> file with all your edits and photos. Upload it next to <code>index.html</code> on your web hosting and every visitor sees the changes.</p>
+          <button class="btn btn-red" type="button" id="publishBtn">Download publish file</button>
+        </div>
+        <div>
+          <h3>Backup</h3>
+          <p>Keep a safe copy of all edits, or restore one later.</p>
+          <button class="btn btn-outline" type="button" id="exportBtn">Download backup</button>
+          <label class="btn btn-outline file-btn">Restore backup
+            <input type="file" id="importFile" accept="application/json" hidden>
+          </label>
+        </div>
+        <div>
+          <h3>Admin passcode</h3>
+          <form id="passcodeForm" class="inline-form">
+            <input type="password" id="newPasscode" required minlength="4" placeholder="New passcode">
+            <button class="btn btn-outline" type="submit">Change</button>
+          </form>
+        </div>
+        <div>
+          <h3>Start over</h3>
+          <p>Remove all dashboard edits on this device and return the website to its original content.</p>
+          <button class="btn btn-danger" type="button" id="resetBtn">Reset all edits</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap admin-footer">
+    <p><a href="../">Back to website</a> &middot; Onyx Academy site admin. Changes preview in this browser until published.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../cms-data.js"></script>
+  <script src="../cms.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
